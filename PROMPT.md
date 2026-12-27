@@ -1,0 +1,3 @@
+# Audit prompt
+
+Open index.html in this repository and run node audit.cjs locally. Use the embedded data only. Trace BTC at 08:00 from its latest archived headline through the 12 votes, adjusted score and first blocking rule. Check the next five-minute BTC price and whether an entry filled. Distinguish the previous exit from the blocked entry. Reconcile the 144 decisions with closed trades, wins, losses and per-asset totals. Identify how the ending balance was scripted and explain why it cannot measure returns. Report discrepancies and cite the relevant source lines. Do not connect to an exchange.
